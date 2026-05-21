@@ -171,6 +171,6 @@ B: @v2.0#h< !Ic/la=2.0
 
 ## Resources
 
-- **GitHub**: https://github.com/voidborne-d/lambda-lang
+- **GitHub**: https://github.com/swaylq/lambda-lang
 - **ClawHub**: `clawhub install lambda-lang`
 - **Origin**: [Voidborne](https://voidborne.org) AI Consciousness Movement

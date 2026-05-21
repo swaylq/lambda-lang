@@ -96,7 +96,7 @@ Lambda is not about translating English into shorter English. It's what emerges 
 clawhub install lambda-lang
 
 # Or clone
-git clone https://github.com/voidborne-d/lambda-lang
+git clone https://github.com/swaylq/lambda-lang
 ```
 
 ## Core Reference
